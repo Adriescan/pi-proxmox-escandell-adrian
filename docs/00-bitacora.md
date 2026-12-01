@@ -57,17 +57,25 @@ las evidencias utiles; evita frases generales como "he trabajado en Proxmox".
 - Pruebas y resultados: Por el momento no se ha probado nada.
 - Documentos o evidencias: Se encuentra dentro del archivo [Instalacion de Proxmox](03-instalacion-proxmox.md) (indicado bajo un subapartado llamado 03.1 Configuracion del nodo).
 - Incidencias y solucion o estado pendiente: no hubo ninguna incidencia.
+- Siguiente paso: mas configuraciones del nodo.
+
+## Sesion 05.1 - 1/12/26
+- Objetivo: continuacion configuracion del nodo.
+- Acciones realizadas: Realizacion de nuevas configuraciones en el nodo.
+- Decisiones y motivos: El motivo de esto a sido por añadido de configuraciones que mejoraran o daran mas margen de almacenamiento en nuestro Proxmox.
+- Pruebas y resultados: Se probaron la creacion de usuario, de roles y asignacion de permisos con varios resultados segun los permisos asignados o quitados tenia.
+- Documentos o evidencias: [Instalacion de Proxmox](03-instalacion-proxmox.md).
+- Incidencias y solucion o estado pendiente: No hubo ninguna incidencia.
 - Siguiente paso: plantilla de Linux.
 
-## Sesion 06 -
-- Objetivo: plantilla de Linux.
-- Acciones realizadas: PENDIENTE.
-- Decisiones y motivos: PENDIENTE.
-- Pruebas y resultados: PENDIENTE.
-- Documentos o evidencias: PENDIENTE.
-- Incidencias y solucion o estado pendiente: PENDIENTE.
-- Siguiente paso: PENDIENTE.
-
+## Sesion 06 - 
+- Objetivo: Plantilla de Linux
+- Acciones realizadas: PENDIENTE
+- Decisiones y motivos: PENDIENTE
+- Pruebas y resultados: PENDIENTE
+- Documentos o evidencias: [Plantilla de Linux](04-plantilla-linux.md).
+- Incidencias y solucion o estado pendiente: PENDIENTE
+- Siguiente paso: PENDIENTE
 
 ## Instrucciones bitacora
 Anadir una entrada con esta estructura en cada sesion. El historial de

@@ -15,6 +15,7 @@ Desplegar y administrar un servicio Linux con Bash y Ansible.
 |---|---|
 | Nodo Proxmox | Instalado correctamente |
 | Configuracion del nodo | Realizada correctamente |
+| Plantilla Linux | PENDIENTE |
 
 [Ficha inicial](docs/00-ficha-inicial.md)
 [Bitacora](docs/00-bitacora.md)
