@@ -108,12 +108,15 @@ Antes de crear y añadir un nuevo disco a nuestra nueva maquina, comprobaremos l
 ![comprobacion-discos-anterior](../evidencias/capturas-o-salidas/04-configuracion-nodo/07-Comprobacion-configuracion-discos-antes.png)
 
 Ahora crearemos un nuevo VDI para nuestra maquina virtual de unos 20GB, este lo destinaremos para hacer el destino de copias de nuestra maquina Proxmox (explicado mas adelante)
+
 ![creacion-nuevo-disco](../evidencias/capturas-o-salidas/04-configuracion-nodo/08-Creacion-segundo-VDI.png)
+
 
 Y lo asignaremos a nuestra maquina virtual de Proxmox
 ![asignacion-nuevo-disco](../evidencias/capturas-o-salidas/04-configuracion-nodo/09-Asignacion-segundo-VDI.png)
 
 Al tener todo esto hecho, enchufaremos nuestro Proxmox de nuevo y mediante el comando mostrado en la captura; mostraremos que se añadio correctamente
+
 ![comprobacion-discos-posterior](../evidencias/capturas-o-salidas/04-configuracion-nodo/10-Comprobacion-configuracion-discos-despues.png)
 
 Ahora empezaremos a preparar el destino para albergar copias, para ello; primero deberemos ir al panel web del Proxmox y iremos a Discos → Directorio → Crear: Directorio, desde ahi asignaremos un sistema de archivos a nuestro nuevo disco (en nuestro caso ext4) y le asignaremos un nombre libre (en este caso copias-disco); tambien dejaremos habilitada agregar almacenamiento
@@ -123,6 +126,7 @@ Al terminar el proceso de creacion del sistema de ficheros en nuestro nuevo disc
 ![comprobacion-creacion-sistema-ficheros-nuevo-disco](../evidencias/capturas-o-salidas/04-configuracion-nodo/12-Comprobacion-creacion-sistema-ficheros.png)
 
 Por ultimo, editaremos su contenido para que admita "Respaldo" (basicamente, permitir copias) limitandolo solo a nuestro nodo y no compartido.
+
 ![permitir-copias-seguridad-nuevo-disco](../evidencias/capturas-o-salidas/04-configuracion-nodo/13-Configuracion-disco-copias.png)
 
 Tambien quitaremos de la particion "local" la opcion de permitir Respaldo; para que se limite a hacer copias solo en nuestro nuevo disco y dejar ese disco con mas margen para plantillas y demas
@@ -179,6 +183,7 @@ En cuanto el firewall, de momento tampoco se ha aplicado ninguna configuracion, 
 | Usuario | alumno-lectura@pve |
 | Rol | AulaLectura |
 | Propagar | Desmarcado |
+
 **No uses / como ruta para este ensayo. En la ventana privada, cierra la sesión de prueba y vuelve a entrar para actualizar la interfaz.** 
 ![asignacion-ususario-rol](../evidencias/capturas-o-salidas/04-configuracion-nodo/20-Asignacion-rol-ususario.png)
 
@@ -193,17 +198,23 @@ https://192.168.56.10:8006/api2/json/nodes/pve-apellido/syslog?limit=1
 **La primera debe devolver datos del estado del nodo en formato JSON: busca uptime, cpu o memory. La segunda debe rechazarse por falta de Sys.Syslog, con código HTTP 403. Son dos consultas de lectura; no modifican el sistema ni requieren crear un token.**
 
 **Si necesitas ver el código HTTP, abre las herramientas del navegador con F12, selecciona Red y recarga la dirección. Un 401 indica que debes revisar la sesión; un 404 requiere comprobar la ruta y el nombre del nodo. Esos errores no demuestran la restricción que buscamos. Si puedes leer el registro, revisa qué cuenta estás usando y si tiene otros roles o grupos.**
+
 Lo que sale al entrar en status
+
 ![ver-status-ususario-con-rol](../evidencias/capturas-o-salidas/04-configuracion-nodo/22-Acceso-usuario-con-rol-a-status.png)
 
 Lo que sale al entrar en syslog
+
 ![ver-syslog-ususario](../evidencias/capturas-o-salidas/04-configuracion-nodo/23-Acceso-usuario-a-syslog.png)
 
 **6. Retira el permiso y repite la consulta. Como administrador, elimina solo la asignación de AulaLectura a alumno-lectura@pve en la ruta del nodo. Mantén la cuenta y recarga status en la ventana privada. Ahora debe rechazarse por permisos. La cuenta sigue existiendo y puede iniciar sesión: lo que has retirado es su autorización para consultar el nodo.**
+
 Quitando el permiso a `alumno-lectura`
+
 ![quitar-rol-ususario](../evidencias/capturas-o-salidas/04-configuracion-nodo/24-Quitar-rol-a-usuario.png)
 
 Lo que sale en status
+
 ![ver-status-ususario-sin-rol](../evidencias/capturas-o-salidas/04-configuracion-nodo/25-Acceso-usuario-sin-rol-a-status.png)
 
 **7. Guarda lo que has comprobado. Completa una tabla con el resultado real, junto con capturas de la asignación y de las consultas:**
