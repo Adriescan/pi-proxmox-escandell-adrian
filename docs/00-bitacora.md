@@ -46,7 +46,7 @@ las evidencias utiles; evita frases generales como "he trabajado en Proxmox".
 - Acciones realizadas: se realizaron mejoras y cambios en nuestra VM de Proxmox como: activar PAE/NX, KVM, cambiar interfaz sata a SCSI.
 - Decisiones y motivos: Se realizo estos cambios para un mejor funcionamiento de nuestra VM.
 - Pruebas y resultados: En ciertos aspectos, se nota una mejora bastante buena.
-- Documentos o evidencias: [Instalacion de Proxmox](03-instalacion-proxmox.md) (se indica tanto la configuracion antigua como los cambios y mejoras).
+- Documentos o evidencias: [Instalacion de Proxmox](03-instalacion-proxmox.md#03-instalacion-proxmox) (se indica tanto la configuracion antigua como los cambios y mejoras).
 - Incidencias y solucion o estado pendiente: no hubo ninguna incidencia.
 - Siguiente paso: configuracion del nodo.
 
@@ -55,7 +55,7 @@ las evidencias utiles; evita frases generales como "he trabajado en Proxmox".
 - Acciones realizadas: Comprobacion y configuracion previa del nodo.
 - Decisiones y motivos: El motivo de esto es tener un pequeño feedback para saber como luego configurar las maquinas virtuales del Proxmox.
 - Pruebas y resultados: Por el momento no se ha probado nada.
-- Documentos o evidencias: Se encuentra dentro del archivo [Instalacion de Proxmox](03-instalacion-proxmox.md) (indicado bajo un subapartado llamado 03.1 Configuracion del nodo).
+- Documentos o evidencias: Se encuentra dentro del archivo [Instalacion de Proxmox](03-instalacion-proxmox.md#04-configuracion-base-del-nodo)
 - Incidencias y solucion o estado pendiente: no hubo ninguna incidencia.
 - Siguiente paso: mas configuraciones del nodo.
 
@@ -64,7 +64,7 @@ las evidencias utiles; evita frases generales como "he trabajado en Proxmox".
 - Acciones realizadas: Realizacion de nuevas configuraciones en el nodo.
 - Decisiones y motivos: El motivo de esto a sido por añadido de configuraciones que mejoraran o daran mas margen de almacenamiento en nuestro Proxmox.
 - Pruebas y resultados: Se probaron la creacion de usuario, de roles y asignacion de permisos con varios resultados segun los permisos asignados o quitados tenia.
-- Documentos o evidencias: [Instalacion de Proxmox](03-instalacion-proxmox.md).
+- Documentos o evidencias: [Instalacion de Proxmox](03-instalacion-proxmox.md#04-configuracion-base-del-nodo).
 - Incidencias y solucion o estado pendiente: No hubo ninguna incidencia.
 - Siguiente paso: plantilla de Linux.
 
